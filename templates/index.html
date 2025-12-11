@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized News</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Daily<span class="accent">Feed</span></h1>
+            <p>Your personalized news aggregator</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="preferences">
+            <h2>Select your interests</h2>
+            <div id="tags-container" class="tags-cloud">
+                <!-- Tags injected by JS -->
+            </div>
+        </section>
+
+        <section class="news-feed">
+            <div class="feed-header">
+                <h2>Top Stories</h2>
+                <div id="loading-indicator" class="hidden">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+            
+            <div id="news-grid" class="grid">
+                <!-- Articles injected by JS -->
+            </div>
+            
+            <div id="error-message" class="hidden error-box"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Powered by <a href="https://newsapi.org" target="_blank">NewsAPI.org</a></p>
+    </footer>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
